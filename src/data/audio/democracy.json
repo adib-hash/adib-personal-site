@@ -1,0 +1,10 @@
+{
+  "slug": "democracy",
+  "src": "/audio/democracy.mp3?v=c8c14813",
+  "provider": "gemini38",
+  "providerLabel": "Gemini · 3.8 Flash TTS",
+  "voice": "Charon",
+  "duration": 849.160000,
+  "title": "Democracy in America",
+  "chapters": []
+}

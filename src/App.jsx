@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+import { Suspense, lazy } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 import Sidebar from "./components/Sidebar";
 import ScrollToTop from "./components/ScrollToTop";
@@ -11,6 +11,9 @@ import ReadingAdd from "./pages/ReadingAdd";
 import NotFound from "./pages/NotFound";
 import { researchItems } from "./data/research";
 import AudioLab from "./pages/AudioLab";
+
+// Unlisted: not in the nav or sitemap, and noindex (see vercel.json).
+const Democracy = lazy(() => import("./pages/listen/Democracy.jsx"));
 
 function MainLayout({ children }) {
   return (
@@ -56,6 +59,8 @@ function App() {
                 />
               ))
             )}
+
+          <Route path="/democracy" element={<Democracy />} />
 
           <Route path="/" element={<MainLayout><Home /></MainLayout>} />
           <Route path="/research" element={<MainLayout><Research /></MainLayout>} />

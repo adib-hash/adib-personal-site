@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.12.0 — 2026-11-27
+
+### Added
+- **An audio edition of Patrick Collison’s "Democracy in America"** at `/democracy`.
+  It's a 14-minute narration with the research pieces' player (±15s skip, playback speed,
+  lock-screen controls) and a link to the original post. The page is unlisted: it's
+  missing from the nav and sitemap and marked noindex, and the essay text isn't reproduced.
+- **Gemini 3.8 Flash TTS narration provider** (`--provider gemini38`). This was its first
+  real use. The high-frequency band holds within about 2 dB from the start to the end of
+  each 80–135 second take, so it avoids the treble fade that Gemini 3.1 develops.
+
 ## 0.11.0 — 2026-10-20
 
 ### Added
