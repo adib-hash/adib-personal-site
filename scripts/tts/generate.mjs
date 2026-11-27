@@ -26,7 +26,7 @@ import { createHash } from "node:crypto";
 import { resolve } from "node:path";
 import { renderChunks } from "./render.mjs";
 
-const PROVIDERS = ["elevenlabs", "openai", "gemini", "googlecloud", "kokoro"];
+const PROVIDERS = ["elevenlabs", "openai", "gemini", "googlecloud", "kokoro", "gemini38"];
 const GAP_SECONDS = 0.7;   // breathing room between chapters
 const BITRATE = "64k";     // CBR mono — plenty for speech, ~10MB for 22 min
 const MIN_CPS = 6;         // below this a chunk has looped/garbled
